@@ -7,8 +7,14 @@ const todos = [
 ];
 
 function getCompletedTodo(todos) {
-  // Start coding here
+  return todos.filter(function(todo) {
+    return todo.completed === true;
+  });
 }
+
+const result = getCompletedTodo(todos);
+console.log("Output: " ,result);
+
 
 getCompletedTodo(todos);
 

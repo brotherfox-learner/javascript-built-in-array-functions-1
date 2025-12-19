@@ -1,7 +1,10 @@
 let words = ["hello", "world"];
 
 function getWordLengths(words) {
-  // Start coding here
+  let result = words.map(function(Word){
+    return Word.length;
+  })
+  return "Output: " + result;
 }
 
 const result = getWordLengths(words);
